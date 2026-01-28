@@ -1,0 +1,6 @@
+export const Header = styled.header`
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+  text-align: center;
+`;
